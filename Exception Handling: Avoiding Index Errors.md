@@ -12,7 +12,24 @@ To write a Python program that handles an **IndexError** when trying to access a
 
 ## 🧾 Program
 Add code here
+```
+my_list = [10, 20, 30, 40, 50]
 
+try:
+    index = int(input("Enter the index: "))
+    print("Element:", my_list[index])
+
+except IndexError:
+    print("Error: Index is out of range!")
+
+except ValueError:
+    print("Please enter a valid integer.")
+```
 ## Output
+```
+Enter the index: 10
+Error: Index is out of range!
+```
 
 ## Result
+Thus, the Python program successfully handles the IndexError exception when trying to access an element beyond the available range of a list.
